@@ -269,7 +269,7 @@ p_logistic_sigmoid <- ggplot(mydata2,
        x = "x",
        y = "probability") +
   theme_minimal() + 
-  theme(axis.text = element_blank())  
+  theme(axis.text.x = element_blank())  
 
 p_logistic_sigmoid_anim <- p_logistic_sigmoid +
   transition_manual(x2, cumulative = TRUE)
